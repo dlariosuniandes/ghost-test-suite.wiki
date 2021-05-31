@@ -19,3 +19,6 @@
 ### [Mecanismos de validación de datos](Mecanismos_validacion_datos)
 
 ### [Retrospectiva DAKI](Retrospectiva_DAKI)
+
+### [Entrega final](Entrega_final)
+
