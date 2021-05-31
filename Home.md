@@ -17,3 +17,5 @@
 ### [Pros y contras herramienta ResembleJS](Pros_contras_ResembleJS)
 
 ### [Mecanismos de validación de datos](Mecanismos_validacion_datos)
+
+### [Retrospectiva DAKI](Retrospectiva_DAKI)
